@@ -10,7 +10,7 @@ wrong encoding or stray byte can never reach the judge silently.
 import os
 import sys
 
-LINE = "Professional floor-licker. I bump into walls, eat your cords, and get stuck under the couch \u2014 but I always come home to my dock. Swipe right, I clean up nice."
+LINE = "I bump into walls, eat your cords, and get stuck under the couch \u2014 but I always come home to my dock. Swipe right: low-maintenance, and I really suck."
 
 
 def main() -> int:
